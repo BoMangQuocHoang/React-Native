@@ -19,7 +19,7 @@
 ---
 
 ## Cách đưa lên Expo Snack để chạy & nộp link
-1. Mở https://snack.expo.dev/@ngocminhtran/bai01_th01 (hoặc tạo Snack mới trên tài khoản của bạn).
+1. Mở https://snack.expo.dev/@quochoang/bai01_th01.
 2. **Đổi SDK góc dưới bên phải sang `v58.0.0`** để chạy được trên **Expo Go** điện thoại của bạn.
 3. Thực hiện theo **Cách 1** (dán code vào `App.js`) hoặc **Cách 2** (tạo các file trong thư mục `components/` trên cột trái của Snack rồi dán code vào từng file và `App.js`).
 4. Bấm **Save**, kiểm tra trên **Expo Go** rồi copy link Snack nộp vào EduLab.
