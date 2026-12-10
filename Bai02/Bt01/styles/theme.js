@@ -1,0 +1,71 @@
+export const THEME_PRESETS = {
+  coral: {
+    id: 'coral',
+    name: 'San Hô Đêm',
+    bg: '#0b111e',
+    surface: '#131c2e',
+    surfaceAlt: '#1a253b',
+    border: '#23324d',
+    accent: '#fb7185',
+    accentSoft: 'rgba(251, 113, 133, 0.16)',
+    accentBorder: '#fda4af',
+    gold: '#fbbf24',
+    text: '#ffffff',
+    textMuted: '#94a3b8',
+    textSubtle: '#cbd5e1',
+  },
+  gold: {
+    id: 'gold',
+    name: 'Hoàng Kim Tu Tiên',
+    bg: '#0c0b16',
+    surface: '#161429',
+    surfaceAlt: '#1f1c38',
+    border: '#2d2952',
+    accent: '#fbbf24',
+    accentSoft: 'rgba(251, 191, 36, 0.16)',
+    accentBorder: '#fde047',
+    gold: '#fbbf24',
+    text: '#ffffff',
+    textMuted: '#a1a1aa',
+    textSubtle: '#e4e4e7',
+  },
+  cyan: {
+    id: 'cyan',
+    name: 'Ngọc Lam AI',
+    bg: '#07131c',
+    surface: '#0f2130',
+    surfaceAlt: '#152d40',
+    border: '#1e3f58',
+    accent: '#38bdf8',
+    accentSoft: 'rgba(56, 189, 248, 0.16)',
+    accentBorder: '#7dd3fc',
+    gold: '#fbbf24',
+    text: '#ffffff',
+    textMuted: '#94a3b8',
+    textSubtle: '#cbd5e1',
+  },
+};
+
+export const SHADOWS = {
+  card: {
+    shadowColor: '#000000',
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.28,
+    shadowRadius: 10,
+    elevation: 6,
+  },
+  floating: {
+    shadowColor: '#000000',
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.36,
+    shadowRadius: 16,
+    elevation: 10,
+  },
+};
+
+export const SPACING = {
+  xs: 6,
+  sm: 10,
+  md: 14,
+  lg: 18,
+};
