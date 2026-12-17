@@ -1,0 +1,9 @@
+{
+  "name": "flashcardapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@expo/vector-icons": "^14.0.0",
+    "react-native-safe-area-context": "^5.1.1"
+  }
+}
