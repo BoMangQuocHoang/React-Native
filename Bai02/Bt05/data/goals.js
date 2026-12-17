@@ -1,0 +1,71 @@
+import { COLORS } from '../styles/theme';
+
+export const STUDENT_PROFILE = {
+  fullName: 'Bo Mang Quốc Hoàng',
+  initials: 'QH',
+  studentId: 'CD-CNTT18B13',
+  className: 'CĐ-CNTT18B',
+};
+
+export const GOALS = [
+  {
+    id: 'g1',
+    category: 'Học tập',
+    icon: '💻',
+    title: 'Thực hành React Native Animated',
+    subtitle: 'Xây dựng hiệu ứng chuyển động mượt cho UI',
+    duration: '45 phút',
+    totalSteps: 4,
+    xpReward: 150,
+    streak: 7,
+    accentColor: COLORS.indigo,
+    softBg: COLORS.indigoSoft,
+    image: require('../assets/goal_study.jpg'),
+    milestones: [
+      'Khởi động & thiết lập Animated.Value',
+      'Tạo thanh tiến độ Animated.timing cho ProgressCard',
+      'Kết hợp scale + translateY cho AnimatedMessage',
+      'Kiểm thử mượt mà & hoàn tất bài tập',
+    ],
+  },
+  {
+    id: 'g2',
+    category: 'Rèn luyện',
+    icon: '🏃',
+    title: 'Chạy bộ buổi sáng 5 km',
+    subtitle: 'Nâng cao sức bền & nhịp tim ổn định mỗi ngày',
+    duration: '35 phút',
+    totalSteps: 4,
+    xpReward: 180,
+    streak: 12,
+    accentColor: COLORS.amber,
+    softBg: COLORS.amberSoft,
+    image: require('../assets/goal_running.jpg'),
+    milestones: [
+      'Khởi động khớp & giãn cơ 5 phút',
+      'Chạy bền nhịp tim ổn định 2.5 km đầu',
+      'Duy trì tốc độ vượt ngưỡng 4 km',
+      'Về đích 5 km & hít thở thả lỏng',
+    ],
+  },
+  {
+    id: 'g3',
+    category: 'Học tập',
+    icon: '📚',
+    title: 'Đọc sách & Ôn thuật toán',
+    subtitle: 'Đọc 15 trang chuyên ngành & giải 1 bài logic',
+    duration: '30 phút',
+    totalSteps: 4,
+    xpReward: 120,
+    streak: 5,
+    accentColor: COLORS.emerald,
+    softBg: COLORS.emeraldSoft,
+    image: require('../assets/goal_reading.jpg'),
+    milestones: [
+      'Đọc 10 trang sách Clean Architecture',
+      'Ghi chú lại 3 nguyên lý quan trọng',
+      'Giải bài tập cấu trúc dữ liệu Stack/Queue',
+      'Tổng kết kiến thức ghi nhớ trong ngày',
+    ],
+  },
+];
